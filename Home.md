@@ -1,0 +1,1 @@
+Clover's tested with 10.15.1 (some .2)
