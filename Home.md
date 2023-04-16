@@ -1,10 +1,11 @@
-Tested with 10.15.1 (some .2)
+All (I think) running with 13.3.1
 
-### CLOVER folders for
+### Opencore EFI folders for
 
 * ASRock H370M-itx
 * ASRock Z390M-itx
-* ASMini 300W
+* ASRock Deskmini 310W
+* Eglobal/Hystou S500
 * Hystou 7500
 * Hystou 8500
 * NUC8i7BNH
