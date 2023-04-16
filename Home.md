@@ -4,6 +4,7 @@ All (I think) running with 13.3.1
 
 * ASRock H370M-itx
 * ASRock Z390M-itx
+* ASRock H570M-itx
 * ASRock Deskmini 310W
 * Eglobal/Hystou S500
 * Hystou 7500
